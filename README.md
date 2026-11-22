@@ -11,7 +11,6 @@
 [![Website](https://img.shields.io/badge/ninepointlabs.com-0A536A?style=for-the-badge&labelColor=0C0E11)](https://ninepointlabs.com)
 [![Blog](https://img.shields.io/badge/blog-0A536A?style=for-the-badge&labelColor=0C0E11)](https://blog.ninepointlabs.com)
 [![Email](https://img.shields.io/badge/hello%40ninepointlabs.com-0A536A?style=for-the-badge&labelColor=0C0E11)](mailto:hello@ninepointlabs.com)
-[![Nostr](https://img.shields.io/badge/%E2%9C%A6%20Nostr-0A536A?style=for-the-badge&labelColor=0C0E11)](https://njump.me/npub13hyx3qsqk3r7ctjqrr49uskut4yqjsxt8uvu4rekr55p08wyhf0qq90nt7)
 [![X](https://img.shields.io/badge/%40ninepointlabs-0A536A?style=for-the-badge&logo=x&logoColor=ECE8E1&labelColor=0C0E11)](https://x.com/ninepointlabs)
 [![YouTube](https://img.shields.io/badge/YouTube-0A536A?style=for-the-badge&logo=youtube&logoColor=ECE8E1&labelColor=0C0E11)](https://www.youtube.com/@ninepointlabs)
 
@@ -35,8 +34,11 @@ Most of what I build is native to [Omarchy](https://omarchy.org), and all of it 
 
 <sub>Latest releases, newest first. The [blog](https://blog.ninepointlabs.com) has the stories.</sub>
 
-- 🧙 **New WoW Forever class companions**: [Tazu's Addon 0.1.1](https://github.com/ninepointlabs/tazus-addon/releases/tag/v0.1.1) (Shaman), [Tristan's Addon 0.1.0](https://github.com/ninepointlabs/tristans-addon/releases/tag/v0.1.0) (Paladin, with PvP), [Parzelle's Addon 0.1.1](https://github.com/ninepointlabs/parzelles-addon/releases/tag/v0.1.1) (Mage) and [Andric's Addon 0.2.2](https://github.com/ninepointlabs/andrics-addon/releases/tag/v0.2.2) (Priest)
-- 🕊️ **[Bahá'í Reader 0.2.1](https://github.com/ninepointlabs/bahai-reader/releases/tag/v0.2.1)**: the 0.2 redesign, with a libadwaita window, a library of books, search, highlights and notes
+- 🕊️ **[Bahá'í Reader 1.1.2](https://github.com/ninepointlabs/bahai-reader/releases/tag/v1.1.2)**: rebuilt with Flutter for Linux, Windows and Android, and 1.1 adds Study, for working through PDFs of your own books ([the story](https://blog.ninepointlabs.com/2026/11/bahai-reader-1-1/))
+- 🧭 **[autonomix-cli 0.4.4](https://github.com/ninepointlabs/autonomix-cli/releases/tag/v0.4.4)** and **[Autonomix for Omarchy 0.1.2](https://github.com/ninepointlabs/omarchy-autonomix/releases/tag/v0.1.2)**: GitHub rate limits, explained instead of shrugged at
+- 🎯 **[The Terminal List 0.1.0](https://github.com/ninepointlabs/the-terminal-list/releases/tag/v0.1.0)**: a WoW Forever watch list for players who crossed you. Open-world PvP killers add themselves.
+- 🗡️ **[Forever Rogue 0.1.2](https://github.com/ninepointlabs/forever-rogue/releases/tag/v0.1.2)**: the do-everything Rogue companion, starting with whose pockets to pick
+- 🧙 **More WoW Forever class companions**: [Tazu's Addon 0.1.1](https://github.com/ninepointlabs/tazus-addon/releases/tag/v0.1.1) (Shaman), [Tristan's Addon 0.1.0](https://github.com/ninepointlabs/tristans-addon/releases/tag/v0.1.0) (Paladin, with PvP), [Parzelle's Addon 0.1.1](https://github.com/ninepointlabs/parzelles-addon/releases/tag/v0.1.1) (Mage) and [Andric's Addon 0.2.2](https://github.com/ninepointlabs/andrics-addon/releases/tag/v0.2.2) (Priest)
 - 📁 **[folderblog 0.2.11](https://github.com/ninepointlabs/folderblog/releases/tag/v0.2.11)**: posts ordered by date and time
 - 📖 **[Dogear 0.1.3](https://github.com/ninepointlabs/dogear/releases/tag/v0.1.3)**: EPUB books, marked up like a PDF
 - ⚔️ **[omaforge 0.2.9](https://github.com/ninepointlabs/omaforge/releases/tag/v0.2.9)**: star addons to find them later
@@ -79,8 +81,8 @@ World of Warcraft addons, on Linux. CurseForge, WoWInterface and GitHub.
 <tr><td width="50%" valign="top">
 
 🕊️ **[Bahá'í Reader](https://bahaireader.org)**<br />
-A quiet place for the Writings. Offline prayer book and reader for Linux.
-<br /><sub>`Python` · `GTK 4`</sub>
+A quiet place for the Writings. Offline prayer book and reader for Linux, Windows and Android.
+<br /><sub>`Flutter` · `Linux, Windows, Android`</sub>
 
 </td><td width="50%" valign="top">
 
@@ -181,7 +183,7 @@ Dead links, found and fixed. Swaps in a Wayback Machine snapshot for Jekyll, Hug
 <tr><td width="50%" valign="top">
 
 🧙 **WoW Forever class companions**<br />
-What to cast, what to wear, where to quest and what to train, in one window. Each is named after one of my characters: [Andric's](https://andricsaddon.myazerothlife.com) (Priest) · [Parzelle's](https://parzelles-addon.myazerothlife.com) (Mage) · [Tristan's](https://github.com/ninepointlabs/tristans-addon) (Paladin) · [Tazu's](https://github.com/ninepointlabs/tazus-addon) (Shaman)
+What to cast, what to wear, where to quest and what to train, in one window. Most are named after one of my characters: [Andric's](https://andricsaddon.myazerothlife.com) (Priest) · [Parzelle's](https://parzelles-addon.myazerothlife.com) (Mage) · [Tristan's](https://github.com/ninepointlabs/tristans-addon) (Paladin) · [Tazu's](https://github.com/ninepointlabs/tazus-addon) (Shaman) · [Forever Rogue](https://github.com/ninepointlabs/forever-rogue) (Rogue)
 <br /><sub>`Lua` · `WoW Forever`</sub>
 
 </td><td width="50%" valign="top">
@@ -189,6 +191,15 @@ What to cast, what to wear, where to quest and what to train, in one window. Eac
 📜 **[StoryTracker](https://github.com/ninepointlabs/wow-storytracker-addon)**<br />
 A WoW addon that logs your adventures so each session can become a story post.
 <br /><sub>`Lua` · `WoW Forever` & `Retail`</sub>
+
+</td></tr>
+<tr><td width="50%" valign="top">
+
+🎯 **[The Terminal List](https://github.com/ninepointlabs/the-terminal-list)**<br />
+A personal watch list for players who crossed you, on both factions. Open-world PvP killers get added automatically, and a red crosshair marks them next time.
+<br /><sub>`Lua` · `WoW Forever`</sub>
+
+</td><td width="50%" valign="top">
 
 </td></tr>
 </table>
@@ -241,10 +252,10 @@ More on the [Nine Point Labs for Omarchy](https://omarchy.ninepointlabs.com) hub
 
 ### ✦ On the Bench
 
-- ⚔️ WoW Forever is live, and my characters keep demanding their own class companion addons. Four so far: Priest, Mage, Paladin and Shaman. [StoryTracker](https://github.com/ninepointlabs/wow-storytracker-addon) snaps its own screenshots, [omaforge](https://omaforge.myazerothlife.com) keeps the addons current, and the new characters are already filing stories for [My Azeroth Life](https://myazerothlife.com).
+- ⚔️ WoW Forever is live, and my characters keep demanding their own class companion addons. Five so far: Priest, Mage, Paladin, Shaman and Rogue, plus [The Terminal List](https://github.com/ninepointlabs/the-terminal-list) for holding grudges responsibly. [StoryTracker](https://github.com/ninepointlabs/wow-storytracker-addon) snaps its own screenshots, [omaforge](https://omaforge.myazerothlife.com) keeps the addons current, and the new characters are already filing stories for [My Azeroth Life](https://myazerothlife.com).
 - 🗄️ **[Persistwise](https://persistwise.com)** is out in the world. Writing that outlasts the platform.
 - ✍️ [I retired Rune](https://blog.ninepointlabs.com/2026/10/sunsetting-rune/). WordCraft already does what I wanted Rune to do, and more, so that's where I write now.
-- 🐧 Getting the apps onto more of Linux, not just Omarchy. Most of the desktop apps now ship AppImages.
+- 🐧 Getting the apps onto more of Linux, not just Omarchy. Most of the desktop apps now ship AppImages, and [Bahá'í Reader](https://bahaireader.org) went further: rebuilt in Flutter, it runs on Windows and Android too.
 - 🤖 Handing the agents more of the busywork, like blog posts and release notes, while I do the worrying.
 - 💡 Whatever idea won't leave me alone this week.
 
