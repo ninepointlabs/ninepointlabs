@@ -34,16 +34,19 @@ Most of what I build is native to [Omarchy](https://omarchy.org), and all of it 
 
 <sub>Latest releases, newest first. The [blog](https://blog.ninepointlabs.com) has the stories.</sub>
 
+- 💬 **[Comms 0.2.1](https://github.com/ninepointlabs/comms/releases/tag/v0.2.1)**: all-in-one text chat for WoW Forever, one addon instead of five. 0.2 adds quick lines for each situation and an optional Combat row ([the story](https://blog.ninepointlabs.com/2026/11/comms-0-2/))
+- 🎯 **[The Terminal List 0.2.0](https://github.com/ninepointlabs/the-terminal-list/releases/tag/v0.2.0)**: Past groups. It now remembers everyone you group with, not just the ones who crossed you.
+- 🗄️ **[Persistwise Desktop 0.1.3](https://persistwise.com)**: Persistwise left the web and moved onto your own computer. A free, open source web archive for Linux, now saving whole forum threads ([the story](https://blog.ninepointlabs.com/2026/11/persistwise-desktop/))
+- 📬 **fm-cli** is now an optional package in the official Omarchy repo. I've been waiting on this one ([the story](https://blog.ninepointlabs.com/2026/11/fm-cli-on-omarchy/))
+- 🧙 **[Tazu's Addon 0.2.0](https://github.com/ninepointlabs/tazus-addon/releases/tag/v0.2.0)**: Dwarf Shamans, world PvP and two smart buttons
+- 🍳 **[Repokase 0.2.6](https://github.com/ninepointlabs/repokase/releases/tag/v0.2.6)**: sturdier, and now as .deb, .rpm and Flatpak
+- ⚔️ **[omaforge 0.2.10](https://github.com/ninepointlabs/omaforge/releases/tag/v0.2.10)**: big voice-over packs update again
 - 🕊️ **[Bahá'í Reader 1.1.2](https://github.com/ninepointlabs/bahai-reader/releases/tag/v1.1.2)**: rebuilt with Flutter for Linux, Windows and Android, and 1.1 adds Study, for working through PDFs of your own books ([the story](https://blog.ninepointlabs.com/2026/11/bahai-reader-1-1/))
 - 🧭 **[autonomix-cli 0.4.4](https://github.com/ninepointlabs/autonomix-cli/releases/tag/v0.4.4)** and **[Autonomix for Omarchy 0.1.2](https://github.com/ninepointlabs/omarchy-autonomix/releases/tag/v0.1.2)**: GitHub rate limits, explained instead of shrugged at
-- 🎯 **[The Terminal List 0.1.0](https://github.com/ninepointlabs/the-terminal-list/releases/tag/v0.1.0)**: a WoW Forever watch list for players who crossed you. Open-world PvP killers add themselves.
-- 🗡️ **[Forever Rogue 0.1.2](https://github.com/ninepointlabs/forever-rogue/releases/tag/v0.1.2)**: the do-everything Rogue companion, starting with whose pockets to pick
-- 🧙 **More WoW Forever class companions**: [Tazu's Addon 0.1.1](https://github.com/ninepointlabs/tazus-addon/releases/tag/v0.1.1) (Shaman), [Tristan's Addon 0.1.0](https://github.com/ninepointlabs/tristans-addon/releases/tag/v0.1.0) (Paladin, with PvP), [Parzelle's Addon 0.1.1](https://github.com/ninepointlabs/parzelles-addon/releases/tag/v0.1.1) (Mage) and [Andric's Addon 0.2.2](https://github.com/ninepointlabs/andrics-addon/releases/tag/v0.2.2) (Priest)
+- 🗡️ **More WoW Forever class companions**: [Forever Rogue 0.1.2](https://github.com/ninepointlabs/forever-rogue/releases/tag/v0.1.2) (Rogue, starting with whose pockets to pick), [Tristan's Addon 0.1.0](https://github.com/ninepointlabs/tristans-addon/releases/tag/v0.1.0) (Paladin, with PvP), [Parzelle's Addon 0.1.1](https://github.com/ninepointlabs/parzelles-addon/releases/tag/v0.1.1) (Mage) and [Andric's Addon 0.2.2](https://github.com/ninepointlabs/andrics-addon/releases/tag/v0.2.2) (Priest)
 - 📁 **[folderblog 0.2.11](https://github.com/ninepointlabs/folderblog/releases/tag/v0.2.11)**: posts ordered by date and time
 - 📖 **[Dogear 0.1.3](https://github.com/ninepointlabs/dogear/releases/tag/v0.1.3)**: EPUB books, marked up like a PDF
-- ⚔️ **[omaforge 0.2.9](https://github.com/ninepointlabs/omaforge/releases/tag/v0.2.9)**: star addons to find them later
-- 📜 **[StoryTracker 1.0.5](https://github.com/ninepointlabs/wow-storytracker-addon/releases/tag/v1.0.5)**: takes its own screenshots at the story moments
-- 🕹️ **[Update Arcade 0.1.3](https://github.com/ninepointlabs/omarchy-update-arcade/releases/tag/v0.1.3)**, 🌴 **[Hyprfall 0.1.4](https://github.com/ninepointlabs/hyprfall/releases/tag/v0.1.4)**, 🧺 **[Barback 0.1.1](https://github.com/ninepointlabs/barback/releases/tag/v0.1.1)**, 🐦 **[Kestrel 0.1.1](https://github.com/ninepointlabs/kestrel/releases/tag/v0.1.1)** and 🔗 **[Linkguard 0.1.0](https://github.com/ninepointlabs/linkguard/releases/tag/v0.1.0)**
+- 📜 **[StoryTracker 1.0.5](https://github.com/ninepointlabs/wow-storytracker-addon/releases/tag/v1.0.5)**, 🕹️ **[Update Arcade 0.1.3](https://github.com/ninepointlabs/omarchy-update-arcade/releases/tag/v0.1.3)**, 🌴 **[Hyprfall 0.1.4](https://github.com/ninepointlabs/hyprfall/releases/tag/v0.1.4)**, 🧺 **[Barback 0.1.1](https://github.com/ninepointlabs/barback/releases/tag/v0.1.1)**, 🐦 **[Kestrel 0.1.1](https://github.com/ninepointlabs/kestrel/releases/tag/v0.1.1)** and 🔗 **[Linkguard 0.1.0](https://github.com/ninepointlabs/linkguard/releases/tag/v0.1.0)**
 
 ### ✦ The Workshop
 
@@ -196,10 +199,14 @@ A WoW addon that logs your adventures so each session can become a story post.
 <tr><td width="50%" valign="top">
 
 🎯 **[The Terminal List](https://github.com/ninepointlabs/the-terminal-list)**<br />
-A personal watch list for players who crossed you, on both factions. Open-world PvP killers get added automatically, and a red crosshair marks them next time.
+A personal watch list for players who crossed you, on both factions. Open-world PvP killers get added automatically, and a red crosshair marks them next time. It also remembers everyone you've grouped with.
 <br /><sub>`Lua` · `WoW Forever`</sub>
 
 </td><td width="50%" valign="top">
+
+💬 **[Comms](https://github.com/ninepointlabs/comms)**<br />
+All-in-one text chat, one addon instead of five. Whisper tabs, chat history, alerts and quick lines, for those of us who'd rather type than talk.
+<br /><sub>`Lua` · `WoW Forever`</sub>
 
 </td></tr>
 </table>
@@ -252,10 +259,10 @@ More on the [Nine Point Labs for Omarchy](https://omarchy.ninepointlabs.com) hub
 
 ### ✦ On the Bench
 
-- ⚔️ WoW Forever is live, and my characters keep demanding their own class companion addons. Five so far: Priest, Mage, Paladin, Shaman and Rogue, plus [The Terminal List](https://github.com/ninepointlabs/the-terminal-list) for holding grudges responsibly. [StoryTracker](https://github.com/ninepointlabs/wow-storytracker-addon) snaps its own screenshots, [omaforge](https://omaforge.myazerothlife.com) keeps the addons current, and the new characters are already filing stories for [My Azeroth Life](https://myazerothlife.com).
+- ⚔️ WoW Forever is live, and my characters keep demanding their own class companion addons. Five so far: Priest, Mage, Paladin, Shaman and Rogue, plus [The Terminal List](https://github.com/ninepointlabs/the-terminal-list) for holding grudges responsibly and [Comms](https://github.com/ninepointlabs/comms) for typing faster than the other guy. [StoryTracker](https://github.com/ninepointlabs/wow-storytracker-addon) snaps its own screenshots, [omaforge](https://omaforge.myazerothlife.com) keeps the addons current, and the new characters are already filing stories for [My Azeroth Life](https://myazerothlife.com).
 - 🗄️ **[Persistwise Desktop](https://persistwise.com)** is out in the world, a personal web archive on your own computer. The website has closed.
 - ✍️ [I retired Rune](https://blog.ninepointlabs.com/2026/10/sunsetting-rune/). WordCraft already does what I wanted Rune to do, and more, so that's where I write now.
-- 🐧 Getting the apps onto more of Linux, not just Omarchy. Most of the desktop apps now ship AppImages, and [Bahá'í Reader](https://bahaireader.org) went further: rebuilt in Flutter, it runs on Windows and Android too.
+- 🐧 Getting the apps onto more of Linux, not just Omarchy. Most of the desktop apps now ship AppImages, Repokase and Persistwise add .deb, .rpm and Flatpak, fm-cli made it into the official Omarchy package repo, and [Bahá'í Reader](https://bahaireader.org) went further: rebuilt in Flutter, it runs on Windows and Android too.
 - 🤖 Handing the agents more of the busywork, like blog posts and release notes, while I do the worrying.
 - 💡 Whatever idea won't leave me alone this week.
 
