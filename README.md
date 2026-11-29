@@ -26,7 +26,7 @@ I love World of Warcraft, and it leaks into everything here: an addon manager, c
 
 I don't write the code. I know what a tool should feel like, I can tell when it's wrong, and I'm stubborn until it's right. A small crew of AI agents does the typing, and I'm [honest about how that works](https://ninepointlabs.com/how-i-build.html). They're named after Ted Lasso characters. No, I will not be taking questions.
 
-Most of what I build is native to [Omarchy](https://omarchy.org), and all of it is open source except Persistwise. I write about it all on [the blog](https://blog.ninepointlabs.com).
+Most of what I build is native to [Omarchy](https://omarchy.org), and all of it is open source. I write about it all on [the blog](https://blog.ninepointlabs.com).
 
 <sub>**Why nine?** In the Army, a nine-line is a short report with nine items. You fill it in, send it, and help is on the way. No fluff, nothing extra, and it works when it counts. I carried that idea with me from the infantry into building software. Nine Point Labs makes small, clear tools for Linux and the open web that do their job and stay out of your way. (And yes, the 'Labs' is a little nod to Bell Labs.)</sub>
 
@@ -161,9 +161,9 @@ A folder is a blog. Save Markdown into a folder and it's live seconds later. Thi
 
 </td><td width="50%" valign="top">
 
-🗄️ **[Persistwise](https://persistwise.com)**<br />
-Writing that outlasts the platform. Every new post archived to the Wayback Machine, IPFS and your own disk.
-<br /><sub>`Rails 8` · web service</sub>
+🗄️ **[Persistwise Desktop](https://persistwise.com)**<br />
+Writing that outlasts the platform. A personal web archive on your own computer, free on Linux: a local copy, the Wayback Machine, and IPFS if you want it.
+<br /><sub>`Rust` · desktop app</sub>
 
 </td></tr>
 <tr><td width="50%" valign="top">
@@ -253,7 +253,7 @@ More on the [Nine Point Labs for Omarchy](https://omarchy.ninepointlabs.com) hub
 ### ✦ On the Bench
 
 - ⚔️ WoW Forever is live, and my characters keep demanding their own class companion addons. Five so far: Priest, Mage, Paladin, Shaman and Rogue, plus [The Terminal List](https://github.com/ninepointlabs/the-terminal-list) for holding grudges responsibly. [StoryTracker](https://github.com/ninepointlabs/wow-storytracker-addon) snaps its own screenshots, [omaforge](https://omaforge.myazerothlife.com) keeps the addons current, and the new characters are already filing stories for [My Azeroth Life](https://myazerothlife.com).
-- 🗄️ **[Persistwise](https://persistwise.com)** is out in the world. Writing that outlasts the platform.
+- 🗄️ **[Persistwise Desktop](https://persistwise.com)** is out in the world, a personal web archive on your own computer. The website has closed.
 - ✍️ [I retired Rune](https://blog.ninepointlabs.com/2026/10/sunsetting-rune/). WordCraft already does what I wanted Rune to do, and more, so that's where I write now.
 - 🐧 Getting the apps onto more of Linux, not just Omarchy. Most of the desktop apps now ship AppImages, and [Bahá'í Reader](https://bahaireader.org) went further: rebuilt in Flutter, it runs on Windows and Android too.
 - 🤖 Handing the agents more of the busywork, like blog posts and release notes, while I do the worrying.
