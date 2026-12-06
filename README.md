@@ -34,9 +34,11 @@ Most of what I build is native to [Omarchy](https://omarchy.org), and all of it 
 
 <sub>Latest releases, newest first. The [blog](https://blog.ninepointlabs.com) has the stories.</sub>
 
-- 💬 **[Comms 0.2.1](https://github.com/ninepointlabs/comms/releases/tag/v0.2.1)**: all-in-one text chat for WoW Forever, one addon instead of five. 0.2 adds quick lines for each situation and an optional Combat row ([the story](https://blog.ninepointlabs.com/2026/11/comms-0-2/))
+- 🏹 **[Gunnar's Addon 0.1.0](https://github.com/ninepointlabs/gunnars-addon/releases/tag/v0.1.0)**: a supply sergeant for Hunters in WoW Forever. Ammo warnings, pet food and bag protection, so running dry or a full bag doesn't end a session early. Brand new and not tested in game yet; Gunnar has to earn his screenshots
+- 💬 **[Comms 0.2.2](https://github.com/ninepointlabs/comms/releases/tag/v0.2.2)**: all-in-one text chat for WoW Forever, one addon instead of five. 0.2 adds quick lines for each situation and an optional Combat row, and 0.2.2 keeps a pinned set pinned, per character ([the story](https://blog.ninepointlabs.com/2026/11/comms-0-2/))
 - 🎯 **[The Terminal List 0.2.0](https://github.com/ninepointlabs/the-terminal-list/releases/tag/v0.2.0)**: Past groups. It now remembers everyone you group with, not just the ones who crossed you.
 - 🗄️ **[Persistwise Desktop 0.1.3](https://persistwise.com)**: Persistwise left the web and moved onto your own computer. A free, open source web archive for Linux, now saving whole forum threads ([the story](https://blog.ninepointlabs.com/2026/11/persistwise-desktop/))
+- 🗃️ **[Jubako](https://jubako.ninepointlabs.com)** is now in the official Omarchy package repo, taking over from omarchy-db: `omarchy pkg add jubako`
 - 📬 **fm-cli** is now an optional package in the official Omarchy repo. I've been waiting on this one ([the story](https://blog.ninepointlabs.com/2026/11/fm-cli-on-omarchy/))
 - 🧙 **[Tazu's Addon 0.2.0](https://github.com/ninepointlabs/tazus-addon/releases/tag/v0.2.0)**: Dwarf Shamans, world PvP and two smart buttons
 - 🍳 **[Repokase 0.2.6](https://github.com/ninepointlabs/repokase/releases/tag/v0.2.6)**: sturdier, and now as .deb, .rpm and Flatpak
@@ -186,7 +188,7 @@ Dead links, found and fixed. Swaps in a Wayback Machine snapshot for Jekyll, Hug
 <tr><td width="50%" valign="top">
 
 🧙 **WoW Forever class companions**<br />
-What to cast, what to wear, where to quest and what to train, in one window. Most are named after one of my characters: [Andric's](https://andricsaddon.myazerothlife.com) (Priest) · [Parzelle's](https://parzelles-addon.myazerothlife.com) (Mage) · [Tristan's](https://github.com/ninepointlabs/tristans-addon) (Paladin) · [Tazu's](https://github.com/ninepointlabs/tazus-addon) (Shaman) · [Forever Rogue](https://github.com/ninepointlabs/forever-rogue) (Rogue)
+What to cast, what to wear, where to quest and what to train, in one window. Most are named after one of my characters: [Andric's](https://andricsaddon.myazerothlife.com) (Priest) · [Parzelle's](https://parzelles-addon.myazerothlife.com) (Mage) · [Tristan's](https://github.com/ninepointlabs/tristans-addon) (Paladin) · [Tazu's](https://github.com/ninepointlabs/tazus-addon) (Shaman) · [Forever Rogue](https://github.com/ninepointlabs/forever-rogue) (Rogue) · [Gunnar's](https://github.com/ninepointlabs/gunnars-addon) (Hunter)
 <br /><sub>`Lua` · `WoW Forever`</sub>
 
 </td><td width="50%" valign="top">
@@ -259,10 +261,10 @@ More on the [Nine Point Labs for Omarchy](https://omarchy.ninepointlabs.com) hub
 
 ### ✦ On the Bench
 
-- ⚔️ WoW Forever is live, and my characters keep demanding their own class companion addons. Five so far: Priest, Mage, Paladin, Shaman and Rogue, plus [The Terminal List](https://github.com/ninepointlabs/the-terminal-list) for holding grudges responsibly and [Comms](https://github.com/ninepointlabs/comms) for typing faster than the other guy. [StoryTracker](https://github.com/ninepointlabs/wow-storytracker-addon) snaps its own screenshots, [omaforge](https://omaforge.myazerothlife.com) keeps the addons current, and the new characters are already filing stories for [My Azeroth Life](https://myazerothlife.com).
+- ⚔️ WoW Forever is live, and my characters keep demanding their own class companion addons. Six so far: Priest, Mage, Paladin, Shaman, Rogue and Hunter, plus [The Terminal List](https://github.com/ninepointlabs/the-terminal-list) for holding grudges responsibly and [Comms](https://github.com/ninepointlabs/comms) for typing faster than the other guy. [StoryTracker](https://github.com/ninepointlabs/wow-storytracker-addon) snaps its own screenshots, [omaforge](https://omaforge.myazerothlife.com) keeps the addons current, and the new characters are already filing stories for [My Azeroth Life](https://myazerothlife.com).
 - 🗄️ **[Persistwise Desktop](https://persistwise.com)** is out in the world, a personal web archive on your own computer. The website has closed.
 - ✍️ [I retired Rune](https://blog.ninepointlabs.com/2026/10/sunsetting-rune/). WordCraft already does what I wanted Rune to do, and more, so that's where I write now.
-- 🐧 Getting the apps onto more of Linux, not just Omarchy. Most of the desktop apps now ship AppImages, Repokase and Persistwise add .deb, .rpm and Flatpak, fm-cli made it into the official Omarchy package repo, and [Bahá'í Reader](https://bahaireader.org) went further: rebuilt in Flutter, it runs on Windows and Android too.
+- 🐧 Getting the apps onto more of Linux, not just Omarchy. Most of the desktop apps now ship AppImages, Repokase and Persistwise add .deb, .rpm and Flatpak, fm-cli and Jubako made it into the official Omarchy package repo, and [Bahá'í Reader](https://bahaireader.org) went further: rebuilt in Flutter, it runs on Windows and Android too.
 - 🤖 Handing the agents more of the busywork, like blog posts and release notes, while I do the worrying.
 - 💡 Whatever idea won't leave me alone this week.
 
